@@ -9,24 +9,15 @@ document.addEventListener("DOMContentLoaded", () => {
     toStationInput.value = tempValue;
   });
 
-const districts = ["Chennai", "Coimbatore", "Madurai", "Trichy", "Salem"];
-const datalistTag = document.getElementById("district-list");
+  const districts = ["Chennai", "Coimbatore", "Madurai", "Trichy", "Salem"];
+  const datalistTag = document.getElementById("district-list");
 
-districts.map((district) => {
+  districts.map((district) => {
     const option = document.createElement("option");
-        option.value = district; 
-    
-    datalistTag.appendChild(option);
-});
+    option.value = district;
 
-  
-  // const tabButtons = document.querySelectorAll(".tab-btn");
-  // tabButtons.forEach((button) => {
-  //   button.addEventListener("click", () => {
-  //     tabButtons.forEach((btn) => btn.classList.remove("active"));
-  //     button.classList.add("active");
-  //   });
-  // });
+    datalistTag.appendChild(option);
+  });
 
   const bookingForm = document.getElementById("bookingForm");
   bookingForm.addEventListener("submit", (event) => {
@@ -36,11 +27,10 @@ districts.map((district) => {
     const to = toStationInput.value.trim();
     const date = document.getElementById("journeyDate").value;
 
-    if (!from || !to) {
+    if (!from && !to) {
       alert("Please enter the departure and destination stations.");
     } else {
       window.location.href = "./html/book.html";
     }
   });
 });
-

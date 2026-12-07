@@ -22,7 +22,7 @@ body {
     font-size: 11px;
 }
 
-.top-left span {
+.top-left > span {
     letter-spacing: 0.5px;
 }
 

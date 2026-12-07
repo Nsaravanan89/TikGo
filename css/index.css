@@ -138,11 +138,6 @@ body {
     gap: 8px;
 }
 
-/* .tab-btn.active {
-    color: var(--accent-blue);
-    border-bottom: 3px solid var(--accent-blue);
-} */
-
 .form-row {
     display: flex;
     gap: 15px;

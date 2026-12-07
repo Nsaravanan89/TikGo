@@ -11,9 +11,6 @@ document.getElementById('loginForm').addEventListener('submit', function(event) 
         return;
     }
     else{
-        window.location.href = "home.html";
+      window.location.href = "./index.html";
     }
-
-    // console.log("Attempting login for:", usernameInput);
-    // alert("Login system connected! Form submitted successfully.");
 });

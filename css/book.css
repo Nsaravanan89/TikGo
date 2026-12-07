@@ -13,7 +13,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 body {
@@ -115,7 +115,7 @@ body {
     width: 100%;
     max-width: 1200px;
     padding: 0 20px;
-    flex-grow: 1;
+    /* flex-grow: 1; */
     margin: 30px auto;
 }
 
@@ -210,7 +210,7 @@ body {
 }
 
 .duration-timeline {
-    flex-grow: 1;
+    /* flex-grow: 1; */
     text-align: center;
     margin: 0 30px;
     position: relative;
