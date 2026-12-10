@@ -458,7 +458,7 @@ body {
     margin-right: 10px;
     width: 16px;
     height: 16px;
-    accent-color: #ffb703; /* Syncs with yellow search button */
+    accent-color: #ffb703; 
     cursor: pointer;
 }
 

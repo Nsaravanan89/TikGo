@@ -11,6 +11,6 @@ document.getElementById('loginForm').addEventListener('submit', function(event) 
         return;
     }
     else{
-      window.location.href = "./index.html";
+      window.location.href = "../index.html";
     }
 });

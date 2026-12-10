@@ -13,11 +13,6 @@ document.getElementById('registerForm').addEventListener('submit', function(even
         window.location.href = "login.html";
     }
 
-    // if (password.length < 6) {
-    //     alert("Password must be at least 6 characters long.");
-    //     return;
-    // }
-
     console.log("Registration Submission:", { fullName, email });
     alert("Registration submitted successfully!");
 });
